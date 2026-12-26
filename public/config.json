@@ -1,0 +1,13 @@
+{
+  "defaultLanguage": "ja",
+  "appTitle": "DBToolRW",
+  "defaultRowLimit": 100,
+  "maxDisplayRows": 1000,
+  "allowConnectionFileDownload": true,
+  "theme": "dark",
+  "metaDir": "meta",
+  "startupCsvUrls": {
+    "connections": "",
+    "metaBaseUrl": ""
+  }
+}
