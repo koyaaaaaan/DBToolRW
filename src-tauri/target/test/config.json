@@ -1,0 +1,8 @@
+{
+  "defaultLanguage": "en",
+  "appTitle": "DBToolRW",
+  "defaultRowLimit": 100,
+  "maxDisplayRows": 1000,
+  "allowConnectionFileDownload": true,
+  "theme": "dark"
+}
